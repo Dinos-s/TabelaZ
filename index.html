@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabela Z - Distribuição Normal</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tabela Z</h1>
+    <p>Distribuição normal padrão: área acumulada P(Z ≤ z)</p>
+  </header>
+
+  <main>
+    <section class="calculadoras">
+      <div class="card">
+        <h2>Z → Probabilidade</h2>
+        <label for="inputZ">Valor de Z</label>
+        <input type="text" id="inputZ" placeholder="Ex.: 1,35" inputmode="decimal" autocomplete="off">
+        <div class="resultado" id="resultadoZ" aria-live="polite">Digite um valor de Z.</div>
+      </div>
+
+      <div class="card">
+        <h2>Probabilidade → Z</h2>
+        <label for="inputP">Probabilidade</label>
+        <input type="text" id="inputP" placeholder="Ex.: 95% ou 0,95" inputmode="decimal" autocomplete="off">
+        <div class="resultado" id="resultadoP" aria-live="polite">Digite uma probabilidade.</div>
+      </div>
+    </section>
+
+    <section class="card grafico-card">
+      <h2>Área sob a curva normal</h2>
+      <svg id="grafico" viewBox="0 0 600 240" role="img" aria-label="Curva normal padrão com a área acumulada pintada"></svg>
+      <p id="legendaGrafico" class="legenda"></p>
+    </section>
+
+    <section class="tabela-wrapper">
+      <p class="nota">
+        Para valores negativos, use a simetria: P(Z ≤ −z) = 1 − P(Z ≤ z).
+      </p>
+      <div class="tabela-scroll">
+        <table id="tabelaZ"></table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
